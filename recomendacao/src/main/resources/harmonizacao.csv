@@ -1,0 +1,148 @@
+generoMusical,generoTmdb,tmdbGenreId,peso,proxy
+Alternativo/Indie,Terror,27,0.80,nao
+Alternativo/Indie,Ficção científica,878,0.45,nao
+Axé,Romance,10749,0.80,sim
+Axé,Família,10751,0.60,sim
+Axé,Drama,18,0.55,sim
+Axé,Música,10402,0.50,sim
+Axé,Comédia,35,0.45,sim
+Axé,Thriller,53,0.40,sim
+Axé,Mistério,9648,0.40,sim
+Axé,Animação,16,0.40,sim
+Blues,Documentário,99,0.75,nao
+Blues,Música,10402,0.65,nao
+Blues,História,36,0.45,sim
+Blues,Ação,28,0.30,nao
+Blues,Ficção científica,878,0.30,nao
+Blues,Faroeste,37,0.30,nao
+Blues,Guerra,10752,0.25,nao
+Blues,Thriller,53,0.25,nao
+Blues,Mistério,9648,0.25,nao
+Blues,Aventura,12,0.20,sim
+Blues,Fantasia,14,0.20,sim
+Blues,Crime,80,0.20,sim
+Clássica,Música,10402,0.75,nao
+Clássica,Documentário,99,0.70,nao
+Clássica,História,36,0.50,sim
+Country,Romance,10749,0.65,nao
+Country,Família,10751,0.50,nao
+Country,Drama,18,0.40,nao
+Country,Música,10402,0.40,nao
+Country,Comédia,35,0.35,nao
+Country,Thriller,53,0.30,nao
+Country,Mistério,9648,0.30,nao
+Country,Animação,16,0.30,nao
+Eletrônica,Terror,27,0.60,sim
+Eletrônica,Ficção científica,878,0.35,sim
+Folk,Documentário,99,0.70,nao
+Folk,Música,10402,0.60,nao
+Folk,História,36,0.40,sim
+Forró,Romance,10749,0.80,sim
+Forró,Família,10751,0.60,sim
+Forró,Drama,18,0.55,sim
+Forró,Música,10402,0.50,sim
+Forró,Comédia,35,0.45,sim
+Forró,Thriller,53,0.40,sim
+Forró,Mistério,9648,0.40,sim
+Forró,Animação,16,0.40,sim
+Funk brasileiro,Romance,10749,0.80,sim
+Funk brasileiro,Família,10751,0.60,sim
+Funk brasileiro,Drama,18,0.55,sim
+Funk brasileiro,Música,10402,0.50,sim
+Funk brasileiro,Comédia,35,0.45,sim
+Funk brasileiro,Thriller,53,0.40,sim
+Funk brasileiro,Mistério,9648,0.40,sim
+Funk brasileiro,Animação,16,0.40,sim
+Gospel,Romance,10749,0.55,nao
+Gospel,Família,10751,0.40,nao
+Gospel,Drama,18,0.35,nao
+Gospel,Música,10402,0.35,nao
+Gospel,Comédia,35,0.30,nao
+Gospel,Thriller,53,0.25,nao
+Gospel,Mistério,9648,0.25,nao
+Gospel,Animação,16,0.25,nao
+Heavy Metal,Terror,27,0.90,nao
+Heavy Metal,Ficção científica,878,0.80,nao
+Heavy Metal,Ação,28,0.30,nao
+Heavy Metal,Faroeste,37,0.25,nao
+Heavy Metal,Guerra,10752,0.25,nao
+Heavy Metal,Thriller,53,0.25,nao
+Heavy Metal,Mistério,9648,0.25,nao
+Heavy Metal,Aventura,12,0.20,sim
+Heavy Metal,Fantasia,14,0.20,sim
+Jazz,Música,10402,0.60,nao
+Jazz,Documentário,99,0.60,nao
+Jazz,História,36,0.40,sim
+MPB,Música,10402,0.50,sim
+MPB,Documentário,99,0.50,sim
+MPB,História,36,0.35,sim
+New Age,Música,10402,0.40,nao
+New Age,Documentário,99,0.40,nao
+New Age,História,36,0.25,sim
+Pagode,Romance,10749,0.80,sim
+Pagode,Família,10751,0.60,sim
+Pagode,Drama,18,0.55,sim
+Pagode,Música,10402,0.50,sim
+Pagode,Comédia,35,0.45,sim
+Pagode,Thriller,53,0.40,sim
+Pagode,Mistério,9648,0.40,sim
+Pagode,Animação,16,0.40,sim
+Pop,Romance,10749,0.95,nao
+Pop,Família,10751,0.75,nao
+Pop,Drama,18,0.60,nao
+Pop,Música,10402,0.60,nao
+Pop,Comédia,35,0.55,nao
+Pop,Thriller,53,0.45,nao
+Pop,Mistério,9648,0.45,nao
+Pop,Animação,16,0.45,nao
+Punk,Terror,27,1.00,nao
+Punk,Ficção científica,878,0.60,nao
+R&B/Soul,Romance,10749,0.70,nao
+R&B/Soul,Família,10751,0.55,nao
+R&B/Soul,Drama,18,0.45,nao
+R&B/Soul,Música,10402,0.45,nao
+R&B/Soul,Comédia,35,0.40,nao
+R&B/Soul,Thriller,53,0.35,nao
+R&B/Soul,Mistério,9648,0.35,nao
+R&B/Soul,Animação,16,0.35,nao
+Rap/Hip-hop,Terror,27,0.85,nao
+Rap/Hip-hop,Romance,10749,0.70,nao
+Rap/Hip-hop,Família,10751,0.55,nao
+Rap/Hip-hop,Ficção científica,878,0.50,nao
+Rap/Hip-hop,Drama,18,0.45,nao
+Rap/Hip-hop,Música,10402,0.45,nao
+Rap/Hip-hop,Comédia,35,0.40,nao
+Rap/Hip-hop,Thriller,53,0.35,nao
+Rap/Hip-hop,Mistério,9648,0.35,nao
+Rap/Hip-hop,Animação,16,0.35,nao
+Reggae,Terror,27,0.60,sim
+Reggae,Ficção científica,878,0.35,sim
+Rock,Terror,27,0.80,nao
+Rock,Ficção científica,878,0.70,nao
+Rock,Ação,28,0.25,nao
+Rock,Faroeste,37,0.20,nao
+Rock,Guerra,10752,0.20,nao
+Rock,Thriller,53,0.20,nao
+Rock,Mistério,9648,0.20,nao
+Samba,Romance,10749,0.80,sim
+Samba,Família,10751,0.60,sim
+Samba,Drama,18,0.55,sim
+Samba,Música,10402,0.50,sim
+Samba,Comédia,35,0.45,sim
+Samba,Thriller,53,0.40,sim
+Samba,Mistério,9648,0.40,sim
+Samba,Animação,16,0.40,sim
+Sertanejo,Romance,10749,0.65,sim
+Sertanejo,Família,10751,0.50,sim
+Sertanejo,Drama,18,0.40,sim
+Sertanejo,Música,10402,0.40,sim
+Sertanejo,Comédia,35,0.35,sim
+Sertanejo,Thriller,53,0.30,sim
+Sertanejo,Mistério,9648,0.30,sim
+Sertanejo,Animação,16,0.30,sim
+World,Música,10402,0.65,nao
+World,Documentário,99,0.60,nao
+World,História,36,0.45,sim
+Ópera,Música,10402,0.70,nao
+Ópera,Documentário,99,0.65,nao
+Ópera,História,36,0.45,sim

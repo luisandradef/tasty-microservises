@@ -1,0 +1,56 @@
+services:
+  perfil-db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: perfil
+      POSTGRES_USER: tasty
+      POSTGRES_PASSWORD: tasty
+    volumes: [perfil-data:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tasty -d perfil"]
+      interval: 5s
+      retries: 10
+
+  recomendacao-db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: recomendacao
+      POSTGRES_USER: tasty
+      POSTGRES_PASSWORD: tasty
+    volumes: [recomendacao-data:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tasty -d recomendacao"]
+      interval: 5s
+      retries: 10
+
+  perfil-musical:
+    build: ./perfil-musical
+    ports: ["8081:8081"]
+    environment:
+      JWT_PRIVATE_KEY: ${JWT_PRIVATE_KEY:?defina no .env}
+      JWT_PUBLIC_KEY: ${JWT_PUBLIC_KEY:?defina no .env}
+      ADMIN_SENHA: ${ADMIN_SENHA:?defina no .env}
+      MUSICBRAINZ_CONTATO: ${MUSICBRAINZ_CONTATO:?defina no .env}
+      DB_URL: jdbc:postgresql://perfil-db:5432/perfil
+      DB_USER: tasty
+      DB_PASSWORD: tasty
+    depends_on:
+      perfil-db: {condition: service_healthy}
+
+  recomendacao:
+    build: ./recomendacao
+    ports: ["8082:8082"]
+    environment:
+      JWT_PUBLIC_KEY: ${JWT_PUBLIC_KEY:?defina no .env}
+      TMDB_TOKEN: ${TMDB_TOKEN:?defina no .env}
+      QUARKUS_REST_CLIENT_PERFIL_URL: http://perfil-musical:8081
+      DB_URL: jdbc:postgresql://recomendacao-db:5432/recomendacao
+      DB_USER: tasty
+      DB_PASSWORD: tasty
+    depends_on:
+      recomendacao-db: {condition: service_healthy}
+      perfil-musical: {condition: service_started}
+
+volumes:
+  perfil-data:
+  recomendacao-data:
